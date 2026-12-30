@@ -1,13 +1,13 @@
 :root {
   --ink: #000000;
-  --paper: ##EFE8DE;
+  --paper: #EFE8DE;
   --cream: #fbf7dc;
   --pink: #7D2542;
-  --pink-bright: ##B8527A;
+  --pink-bright: #B8527A;
   --green: #d4daae;
   --soft-green: #eef2d7;
   --line: #d8d7bd;
-  --content-width: 1020px;
+  --content-width: 1340px;
 }
 
 * {
@@ -46,13 +46,13 @@ h2 {
 
 h1 {
   margin-bottom: 22px;
-  font-size: clamp(3.1rem, 6vw, 5.8rem);
+  font-size: clamp(3.1rem, 4.2vw, 4.1rem);
   line-height: 1;
 }
 
 h2 {
   margin-bottom: 24px;
-  font-size: clamp(2.8rem, 5vw, 5.2rem);
+  font-size: clamp(2.8rem, 4vw, 3.7rem);
   line-height: 1;
 }
 
@@ -72,18 +72,20 @@ li {
 }
 
 .site-header {
-  position: absolute;
+  position: relative;
   z-index: 10;
-  top: 0;
+  top: auto;
   left: 0;
   width: 100%;
-  padding: 62px 24px;
+  height: 100px;
+  padding: 30px 24px;
+  background: var(--paper);
 }
 
 .site-nav {
   display: flex;
   justify-content: center;
-  gap: clamp(40px, 7vw, 110px);
+  gap: clamp(60px, 11vw, 160px);
 }
 
 .site-nav a {
@@ -101,7 +103,7 @@ li {
 }
 
 .hero {
-  height: clamp(360px, 40vw, 598px);
+  height: 498px;
   overflow: hidden;
   background: #b9c6a1;
 }
@@ -120,8 +122,8 @@ li {
 
 .about {
   display: grid;
-  grid-template-columns: minmax(260px, 430px) 1fr;
-  gap: clamp(52px, 7vw, 95px);
+  grid-template-columns: 458px 1fr;
+  gap: clamp(70px, 9vw, 132px);
   align-items: center;
   padding-block: clamp(84px, 9vw, 140px);
 }
@@ -219,41 +221,35 @@ li {
 
 .projects__grid {
   display: grid;
-  grid-template-columns: minmax(280px, 420px) 1fr;
-  gap: clamp(60px, 9vw, 125px);
+  grid-template-columns: 498px 1fr;
+  gap: clamp(60px, 6vw, 70px);
   align-items: center;
 }
 
 .project-card {
   position: relative;
   width: 100%;
-  padding: 36px 30px 0;
+  padding: 0;
   overflow: hidden;
-  border-radius: 30px 30px 0 0;
+  border-radius: 20px;
   background: #fff;
   box-shadow: 0 10px 20px rgba(55, 55, 35, 0.13);
 }
 
 .project-card__preview {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  height: 300px;
-  padding: 20px;
-  background:
-    linear-gradient(rgba(164, 204, 224, 0.35) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(164, 204, 224, 0.35) 1px, transparent 1px),
-    #f5f7f5;
-  background-size: 45px 45px;
+  height: 412px;
+  overflow: hidden;
+  background: #b18a87;
 }
 
-.project-card__preview span {
-  border: 2px solid rgba(180, 205, 216, 0.65);
-  background: rgba(255, 255, 255, 0.5);
+.project-card__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .project-card p {
-  margin: 0 -30px;
+  margin: 0;
   padding: 24px 30px;
   color: #fff;
   background: var(--pink-bright);
@@ -309,21 +305,22 @@ li {
   background: var(--green);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .site-header {
-    padding: 28px 16px;
+    height: 100px;
+    padding: 37px 16px;
   }
 
   .site-nav {
-    gap: 22px;
+    gap: clamp(24px, 7vw, 52px);
   }
 
   .site-nav a {
-    font-size: 0.92rem;
+    font-size: clamp(0.75rem, 1.7vw, 0.8125rem);
   }
 
   .hero {
-    height: 330px;
+    height: 190px;
   }
 
   .section-shell {
@@ -331,9 +328,10 @@ li {
   }
 
   .about {
-    grid-template-columns: 1fr;
-    gap: 70px;
-    padding-block: 76px 110px;
+    grid-template-columns: 33% 1fr;
+    gap: clamp(40px, 9vw, 70px);
+    align-items: start;
+    padding-block: 50px 80px;
   }
   .about__star--top {
     top: -36px;
@@ -345,13 +343,13 @@ li {
     left: -38px;
   }
   .about__portrait-wrap {
-    width: min(88%, 430px);
-    margin-inline: auto;
+    width: 100%;
+    margin-inline: 0;
   }
 
   h1,
   h2 {
-    font-size: clamp(2.55rem, 12vw, 4.1rem);
+    font-size: 2rem;
   }
 
   .panel {
@@ -416,16 +414,37 @@ li {
 }
 
 @media (max-width: 420px) {
+  .site-header {
+    height: 50px;
+    padding: 16px 10px;
+  }
+
   .site-nav {
     gap: 13px;
   }
 
   .site-nav a {
-    font-size: 0.78rem;
+    font-size: 0.75rem;
   }
 
   .hero {
-    height: 290px;
+    height: 95px;
+  }
+
+  .about {
+    gap: 40px;
+    padding-block: 25px 55px;
+  }
+
+  h1,
+  h2 {
+    font-size: 1rem;
+  }
+
+  p,
+  a,
+  li {
+    font-size: 0.75rem;
   }
 
   .skill-list {
