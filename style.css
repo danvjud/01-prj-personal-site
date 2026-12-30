@@ -1,6 +1,6 @@
 :root {
   --ink: #000000;
-  --paper: ##efe8de;
+  --paper: ##EFE8DE;
   --cream: #fbf7dc;
   --pink: #7D2542;
   --pink-bright: ##B8527A;
@@ -88,7 +88,7 @@ li {
 
 .site-nav a {
   color: #8f2448;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: SUSE Mono, Georgia, "Times New Roman", serif;
   font-size: clamp(1.1rem, 2vw, 1.75rem);
   text-decoration: none;
 }
@@ -174,7 +174,7 @@ li {
 .panel {
   border: 2px solid var(--line);
   border-radius: 62px;
-  background: rgba(255, 255, 255, 0.38);
+  background: var(--cream);
   box-shadow: 0 10px 12px rgba(50, 52, 30, 0.18);
 }
 
